@@ -23,7 +23,7 @@ Built entirely with Python's built-in standard library—no external dependencie
 * **`hashlib`**: Generates SHA-256 cryptographic hashes for password and biometric verification, and provides the SHA-1 algorithm for HMAC.
 * **`hmac`**: Computes keyed-hash message authentication codes for TOTP generation.
 * **`base64`**: Decodes the Base32-encoded TOTP secret key.
-* * **`struct`**: Packs the Unix time-step counter into an 8-byte big-endian binary format.
+* **`struct`**: Packs the Unix time-step counter into an 8-byte big-endian binary format.
 * **`time`**: Retrieves the current Unix timestamp to calculate 30-second authentication windows.
 
 ---
@@ -69,7 +69,7 @@ Built entirely with Python's built-in standard library—no external dependencie
 
 3. **Test Credentials (Default Demo Values):**
    * **Password:** `MySecurePassword123`
-   *  * **6-Digit TOTP:** Generate using any standard authenticator app or TOTP tool with the Base32 secret `JBSWY3DPEHPK3PXP`
+   * **6-Digit TOTP:** Generate using any standard authenticator app or TOTP tool with the Base32 secret `JBSWY3DPEHPK3PXP`
    * **Biometric Key:** `fingerprint-key-01`
 
 ---
